@@ -1,3 +1,5 @@
+//Kjo eshte menyra e pare dhe quhet Compositions.
+
 // class Wheels {
 
 //     public rotate(): string {
@@ -32,6 +34,8 @@
 
 
 
+//Kjo eshte menyra e dyte dhe eshte me Dependency Injection.
+//Kete si shembull e kemi tekn NextJS
 class Wheels {
 
     public rotate(): string {
